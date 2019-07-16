@@ -1,8 +1,8 @@
-![](img/logo-full.png)
+![](https://github.com/ayushzenith/Racecar-BeaverworksMIT-WriteUp/blob/master/img/logo-full.png)
 <br/>
 <br/>
 <br/>
-![](img/racecar.png)
+![](https://github.com/ayushzenith/Racecar-BeaverworksMIT-WriteUp/blob/master/img/racecar.png)
 
 # Welcome!
 Hi! [Ayush](https://ayushzenith.tech) here!
